@@ -1,0 +1,915 @@
+/* @media (max-width: 1199.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 52px;
+    }
+
+    .section-3 .container .d-flex .main-content,
+    .section-3 .container .d-flex .what-we-do-img {
+        width: 48%;
+    }
+
+    .section-4 .container .team .player {
+        width: 30%;
+    }
+}
+
+
+@media (max-width: 991.98px) {
+    section .section-1 {
+        background-attachment: scroll;
+    }
+
+    section .section-1.d-flex {
+        height: auto !important;
+        min-height: 100vh;
+        padding: 140px 0 60px 0;
+    }
+
+    section .section-1 .container .row .left {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+    section .section-1 .container .row .left h1 {
+        font-size: 42px;
+    }
+
+    section .section-1 .container .row .left .btn {
+        margin-bottom: 10px;
+    }
+
+    section .section-1 .container .row .right {
+        max-height: none !important;
+    }
+
+    section .section-1 .container .row .right img {
+        height: 320px !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        left: 15px;
+        bottom: -20px;
+    }
+
+
+    section .head span {
+        font-size: 38px;
+    }
+
+    .main-card {
+        height: 260px;
+    }
+
+    .section-3 .container .d-flex .main-content,
+    .section-3 .container .d-flex .what-we-do-img {
+        width: 100%;
+    }
+
+    .section-3 .container .d-flex .main-content .content {
+        width: 70%;
+        margin: 50px auto;
+    }
+
+    .section-3 .container .icon-game .back-ground {
+        width: 90%;
+        height: 160px;
+    }
+
+    .section-3 .container .icon-game .games .game {
+        width: 80px;
+        height: 80px;
+    }
+
+    .section-4 .container .team .player {
+        width: 45%;
+        height: 300px;
+    }
+
+    .section-5 .container .contact.d-flex {
+        flex-direction: column;
+    }
+
+    .section-5 .container .contact .left,
+    .section-5 .container .right {
+        width: 100% !important;
+    }
+
+    .section-5 .container .contact .item {
+        width: 100%;
+    }
+
+    .section-5 .container .right {
+        margin-top: 30px;
+    }
+}
+
+
+@media (max-width: 767.98px) {
+
+    section .section-1 .container .row .left h1 {
+        font-size: 34px;
+    }
+
+    section .section-1 .container .row .left p {
+        margin-right: 0 !important;
+    }
+
+    section .section-1 .container .row .left .btn {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    section .head span {
+        font-size: 28px;
+    }
+
+    .main-carousel .carousel-item .row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-card {
+        height: 280px;
+        width: 100%;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .section-3 .container .d-flex .main-content .content {
+        margin: 40px auto;
+    }
+
+    .section-4 .container .team .player {
+        width: 100%;
+        height: 280px;
+    }
+
+    .section-5 .container .contact .item {
+        padding: 30px !important;
+    }
+
+    .section-5 .container .right form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    section .section-1 .container .row .left h1 {
+        font-size: 28px;
+    }
+
+    section .section-1 .container .row .right img {
+        height: 240px !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        padding: 12px 16px;
+    }
+
+    section .section-1 .container .row .right .active h6 {
+        font-size: 10px;
+    }
+
+    section .section-1 .container .row .right .active span {
+        font-size: 14px;
+    }
+
+    section .head h2::after,
+    section .head h2::before {
+        width: 40px;
+    }
+
+    .section-4 .container .team .player .content {
+        width: 100%;
+        justify-content: space-between;
+        padding-right: 10px;
+    }
+
+    .section-4 .container .team .player .content .right h3 {
+        font-size: 12px;
+    }
+
+    .section-5 .container .contact .item {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px !important;
+    }
+
+    .section-5 .container .contact .item i {
+        margin: 0 auto;
+    }
+
+
+    footer .d-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    footer .d-flex .left,
+    footer .d-flex .right {
+        width: 100% !important;
+        justify-content: center;
+    }
+} 
+
+
+@media (min-width: 992px) {
+    nav .navbar-collapse {
+        display: flex !important;
+        justify-content: space-between;
+    }
+}
+
+
+@media (max-width: 991.98px) {
+    
+
+    nav .navbar-collapse {
+        background-color: #0b0e13;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    nav .d-flex {
+        margin-top: 15px;
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 15px;
+    }
+
+    section .section-1 {
+        height: auto !important;
+        min-height: 100vh;
+        padding: 120px 0 60px 0;
+    }
+
+
+    section .section-1 .container .row .left {
+        text-align: left !important;
+        /* display: flex;
+        flex-direction: column; *
+        display: block;
+        align-items: flex-start !important;
+        margin-bottom: 40px;
+        padding-right: 15px;
+    }
+
+    section .section-1 .container .row .left h1 {
+        font-size: 46px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 24px !important;
+        text-align: left !important;
+    }
+
+    section .section-1 .container .row .left p {
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+        max-width: 520px !important;
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: left !important;
+        margin-bottom: 28px !important;
+    }
+
+    section .section-1 .container .row .left button {
+        display: inline-block !important;
+        width: auto !important;
+        white-space: nowrap;
+        margin-right: 12px !important;
+        margin-bottom: 10px !important;
+    }
+
+    section .section-1 .container .row .right {
+        max-height: none !important;
+        justify-content: center;
+        margin: 0 auto !important;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    section .section-1 .container .row .right .active {
+        bottom: 15px;
+        left: 15px;
+        transform: none;
+    }
+
+    .section-3 .container .d-flex .main-content {
+        width: 48%;
+    }
+
+    .section-4 .container .team .player {
+        width: 45%;
+    }
+
+    .section-5 .container .contact {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .section-5 .container .contact .left,
+    .section-5 .container .right {
+        width: 100% !important;
+    }
+
+    .section-5 .container .contact .item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    section .head span {
+        font-size: 36px;
+    }
+
+    .main-card {
+        margin-bottom: 20px;
+        height: 250px;
+    }
+
+    .section-3 .container .d-flex .main-content {
+        width: 100%;
+    }
+
+    .section-4 .container .team .player {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    footer .item {
+        margin-bottom: 30px;
+    }
+
+    footer .d-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    footer .d-flex .left,
+    footer .d-flex .right {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+}
+
+@media (max-width: 576px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 34px !important;
+    }
+
+    section .section-1 .container .row .left button {
+        display: block !important;
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        bottom: 10px;
+        left: 10px;
+        padding: 10px 15px;
+    }
+} */
+
+
+
+
+
+/* 
+@media (min-width: 992px) {
+    nav .navbar-collapse {
+        display: flex !important;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 52px;
+    }
+
+    .section-3 .container .d-flex .main-content,
+    .section-3 .container .d-flex .what-we-do-img {
+        width: 48%;
+    }
+
+    .section-4 .container .team .player {
+        width: 30%;
+    }
+}
+
+@media (max-width: 991.98px) {
+    nav .navbar-collapse {
+        background-color: #0b0e13;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    nav .d-flex {
+        margin-top: 15px;
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 15px;
+    }
+
+    section .section-1 {
+        background-attachment: scroll;
+        height: auto !important;
+        min-height: 100vh;
+        padding: 120px 0 60px 0;
+    }
+
+    section .section-1 .container .row .left {
+        text-align: left !important;
+        display: block !important;
+        margin-bottom: 40px;
+        padding-right: 15px;
+    }
+
+    section .section-1 .container .row .left h1 {
+        font-size: 46px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 24px !important;
+        text-align: left !important;
+    }
+
+    section .section-1 .container .row .left p {
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+        max-width: 520px !important;
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: left !important;
+        margin-bottom: 28px !important;
+    }
+
+    section .section-1 .container .row .left .btn,
+    section .section-1 .container .row .left button {
+        display: inline-block !important;
+        width: auto !important;
+        white-space: nowrap;
+        margin-right: 12px !important;
+        margin-bottom: 10px !important;
+    }
+
+    section .section-1 .container .row .right {
+        max-height: none !important;
+        justify-content: center;
+        margin: 0 auto !important;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    section .section-1 .container .row .right img {
+        height: 320px !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        bottom: 15px;
+        left: 15px;
+        transform: none;
+    }
+
+    section .head span {
+        font-size: 38px;
+    }
+
+    .main-card {
+        height: 260px;
+    }
+
+    .section-3 .container .d-flex .main-content,
+    .section-3 .container .d-flex .what-we-do-img {
+        width: 100%;
+    }
+
+    .section-3 .container .d-flex .main-content .content {
+        width: 70%;
+        margin: 50px auto;
+    }
+
+    .section-3 .container .icon-game .back-ground {
+        width: 90%;
+        height: 160px;
+    }
+
+    .section-3 .container .icon-game .games .game {
+        width: 80px;
+        height: 80px;
+    }
+
+    .section-4 .container .team .player {
+        width: 45%;
+        height: 300px;
+    }
+
+    .section-5 .container .contact {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .section-5 .container .contact .left,
+    .section-5 .container .right {
+        width: 100% !important;
+        margin-top: 0;
+    }
+
+    .section-5 .container .contact .item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 34px;
+    }
+
+    section .head span {
+        font-size: 28px;
+    }
+
+    .main-carousel .carousel-item .row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-card {
+        height: 280px;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .section-3 .container .d-flex .main-content .content {
+        margin: 40px auto;
+    }
+
+    .section-4 .container .team .player {
+        width: 100%;
+        max-width: 320px;
+        height: 280px;
+    }
+
+    .section-5 .container .contact .item {
+        padding: 30px !important;
+    }
+
+    .section-5 .container .right form {
+        width: 100%;
+    }
+
+    footer .item {
+        margin-bottom: 30px;
+    }
+
+    footer .d-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    footer .d-flex .left,
+    footer .d-flex .right {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 28px !important;
+    }
+
+    section .section-1 .container .row .left .btn,
+    section .section-1 .container .row .left button {
+        display: block !important;
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
+
+    section .section-1 .container .row .right img {
+        height: 240px !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        bottom: 10px;
+        left: 10px;
+        padding: 10px 15px;
+    }
+
+    section .section-1 .container .row .right .active h6 {
+        font-size: 10px;
+    }
+
+    section .section-1 .container .row .right .active span {
+        font-size: 14px;
+    }
+
+    section .head h2::after,
+    section .head h2::before {
+        width: 40px;
+    }
+
+    .section-4 .container .team .player .content {
+        width: 100%;
+        justify-content: space-between;
+        padding-right: 10px;
+    }
+
+    .section-4 .container .team .player .content .right h3 {
+        font-size: 12px;
+    }
+
+    .section-5 .container .contact .item {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px !important;
+    }
+
+    .section-5 .container .contact .item i {
+        margin: 0 auto;
+    }
+}
+
+ */
+
+
+
+
+
+
+@media (min-width: 992px) {
+    nav .navbar-collapse {
+        display: flex !important;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 52px;
+    }
+
+    .section-3 .container .d-flex .main-content,
+    .section-3 .container .d-flex .what-we-do-img {
+        width: 48%;
+    }
+
+    .section-4 .container .team .player {
+        width: 30%;
+    }
+}
+
+@media (max-width: 991.98px) {
+    nav .navbar-collapse {
+        background-color: #0b0e13;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    nav .d-flex {
+        margin-top: 15px;
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 15px;
+    }
+
+    section .section-1 {
+        background-attachment: scroll;
+        height: auto !important;
+        min-height: 100vh;
+        padding: 120px 0 60px 0;
+    }
+
+    /* تحويل الحاوية إلى Flex لكبح هبوط الأزرار */
+    section .section-1 .container .row .left {
+        text-align: left !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+        margin-bottom: 40px;
+        padding-right: 15px;
+    }
+
+    section .section-1 .container .row .left h1 {
+        width: 100% !important;
+        font-size: 46px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 24px !important;
+        text-align: left !important;
+    }
+
+    section .section-1 .container .row .left p {
+        width: 100% !important;
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+        max-width: 520px !important;
+        font-size: 16px;
+        line-height: 1.6;
+        text-align: left !important;
+        margin-bottom: 28px !important;
+    }
+
+    section .section-1 .container .row .left .btn,
+    section .section-1 .container .row .left button {
+        display: inline-flex !important;
+        width: auto !important;
+        max-width: max-content !important;
+        white-space: nowrap !important;
+        margin-right: 12px !important;
+        margin-bottom: 10px !important;
+        float: none !important;
+    }
+
+    section .section-1 .container .row .right {
+        max-height: none !important;
+        justify-content: center;
+        margin: 0 auto !important;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    section .section-1 .container .row .right img {
+        height: 320px !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        bottom: 15px;
+        left: 15px;
+        transform: none;
+    }
+
+    section .head span {
+        font-size: 38px;
+    }
+
+    .main-card {
+        height: 260px;
+    }
+
+    .section-3 .container .d-flex .main-content,
+    .section-3 .container .d-flex .what-we-do-img {
+        width: 100%;
+    }
+
+    .section-3 .container .d-flex .main-content .content {
+        width: 70%;
+        margin: 50px auto;
+    }
+
+    .section-3 .container .icon-game .back-ground {
+        width: 90%;
+        height: 160px;
+    }
+
+    .section-3 .container .icon-game .games .game {
+        width: 80px;
+        height: 80px;
+    }
+
+    .section-4 .container .team .player {
+        width: 45%;
+        height: 300px;
+    }
+
+    .section-5 .container .contact {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .section-5 .container .contact .left,
+    .section-5 .container .right {
+        width: 100% !important;
+        margin-top: 0;
+    }
+
+    .section-5 .container .contact .item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 767.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 34px;
+    }
+
+    section .head span {
+        font-size: 28px;
+    }
+
+    .main-carousel .carousel-item .row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-card {
+        height: 280px;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .section-3 .container .d-flex .main-content .content {
+        margin: 40px auto;
+    }
+
+    .section-4 .container .team .player {
+        width: 100%;
+        max-width: 320px;
+        height: 280px;
+    }
+
+    .section-5 .container .contact .item {
+        padding: 30px !important;
+    }
+
+    .section-5 .container .right form {
+        width: 100%;
+    }
+
+    footer .item {
+        margin-bottom: 30px;
+    }
+
+    footer .d-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    footer .d-flex .left,
+    footer .d-flex .right {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    section .section-1 .container .row .left h1 {
+        font-size: 28px !important;
+    }
+
+    section .section-1 .container .row .left .btn,
+    section .section-1 .container .row .left button {
+        display: block !important;
+        width: 100% !important;
+        margin-right: 0 !important;
+    }
+
+    section .section-1 .container .row .right img {
+        height: 240px !important;
+    }
+
+    section .section-1 .container .row .right .active {
+        bottom: 10px;
+        left: 10px;
+        padding: 10px 15px;
+    }
+
+    section .section-1 .container .row .right .active h6 {
+        font-size: 10px;
+    }
+
+    section .section-1 .container .row .right .active span {
+        font-size: 14px;
+    }
+
+    section .head h2::after,
+    section .head h2::before {
+        width: 40px;
+    }
+
+    .section-4 .container .team .player .content {
+        width: 100%;
+        justify-content: space-between;
+        padding-right: 10px;
+    }
+
+    .section-4 .container .team .player .content .right h3 {
+        font-size: 12px;
+    }
+
+    .section-5 .container .contact .item {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px !important;
+    }
+
+    .section-5 .container .contact .item i {
+        margin: 0 auto;
+    }
+}
